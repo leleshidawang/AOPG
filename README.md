@@ -1,5 +1,5 @@
 
-# AOPG: Short Peptide Antioxidant Activity Predictor
+## AOPG: A Short Peptide Antioxidant Activity Predictor
 
 A self-supervised pre-trained graph neural network (GNN) for predicting the antioxidant activity of short peptides.
 
