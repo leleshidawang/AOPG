@@ -20,7 +20,7 @@ CSV_PATH = "00_cleaned_data_aop_3pep.csv"
 OUTPUT_CSV_NAME = "05_2d_pretrained_model/2d_cv_results_20fold.csv"
 OUTPUT_PRED_CSV_NAME = "05_2d_pretrained_model/2d_cv_predictions_20fold.csv"
 
-INFERENCE_CSV_PATH = "independent_test_aops_from_paper/02_2025_AOPs_ORAC.csv"
+INFERENCE_CSV_PATH = "path/to/your_custom_dataset.csv"
 INFERENCE_OUTPUT_DIR = "010_csv_inference_results"
 INFERENCE_ENSEMBLE_CSV = os.path.join(INFERENCE_OUTPUT_DIR, "02_2025_AOPs_ABTS_predictions_20fold.csv")
 
